@@ -13,7 +13,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            color: white;
+            color: Lightgreen;
         }
 
         .clock-container {
